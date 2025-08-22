@@ -293,7 +293,7 @@ button {
     }
     
     .signature-img {
-        height: 80px;
+        height: 60px;
         margin-bottom: 10px;
     }
     
@@ -327,5 +327,4 @@ button {
             font-size: 10pt;
         }
     }
-
 }
