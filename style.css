@@ -300,6 +300,7 @@ button {
     .signature-name {
         font-weight: bold;
         margin-top: 5px;
+        height: 7px;
     }
     
     .signature-label {
@@ -326,4 +327,5 @@ button {
             font-size: 10pt;
         }
     }
+
 }
