@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Office Hours Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Office Hours Calculator</h1>
+        
+        <div class="personal-info">
+            <div class="info-row">
+                <div class="info-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" class="info-input">
+                </div>
+                <div class="info-group">
+                    <label for="program">Program:</label>
+                    <input type="text" id="program" class="info-input">
+                </div>
+            </div>
+            <div class="info-row">
+                <div class="info-group">
+                    <label for="supervisor-name">Name of HTE Supervisor:</label>
+                    <input type="text" id="supervisor-name" class="info-input">
+                </div>
+            </div>
+        </div>
+        
+        <div class="signature-upload">
+            <h3>E-Signatures</h3>
+            <div class="info-row">
+                <div class="upload-group">
+                    <label for="signature-upload">Your E-signature (Photo):</label>
+                    <input type="file" id="signature-upload" accept="image/*" class="info-input">
+                    <img id="signature-preview" class="signature-preview" alt="Your signature preview">
+                </div>
+                <div class="upload-group">
+                    <label for="supervisor-signature-upload">HTE Supervisor E-signature (Photo):</label>
+                    <input type="file" id="supervisor-signature-upload" accept="image/*" class="info-input">
+                    <img id="supervisor-signature-preview" class="signature-preview" alt="Supervisor signature preview">
+                </div>
+            </div>
+        </div>
+        
+        <p class="description">Calculate your total work hours across multiple days</p>
+        
+        <div id="entries-container">
+            <div class="entry" id="entry-1">
+                <div class="input-group">
+                    <label for="date-1">Date</label>
+                    <input type="date" id="date-1" class="date-input" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="time-in-1">Time In</label>
+                    <input type="time" id="time-in-1" class="time-in-input" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="time-out-1">Time Out</label>
+                    <input type="time" id="time-out-1" class="time-out-input" required>
+                </div>
+                
+                <button class="remove-btn" data-id="1">Remove</button>
+            </div>
+        </div>
+        
+        <div class="buttons">
+            <button id="add-entry">Add Another Date</button>
+            <button id="calculate">Calculate Total Hours</button>
+            <button id="print-btn">Print Timesheet</button>
+        </div>
+        
+        <div class="result">
+            <h2>Total Hours</h2>
+            <p id="total-hours">0 hours 0 minutes</p>
+        </div>
+        
+        <div class="signature-section print-only">
+            <div class="signature-box">
+                <div id="print-signature" class="signature-img"></div>
+                <div class="signature-name" id="print-name"></div>
+                <div class="signature-line">_________________________</div>
+                <div class="signature-label">OJT Trainee</div>
+                <div class="program-label" id="print-program"></div>
+            </div>
+            
+            <div class="signature-box">
+                <div id="print-supervisor-signature" class="signature-img"></div>
+                <div class="signature-name" id="print-supervisor-name"></div>
+                <div class="signature-line">_________________________</div>
+                <div class="signature-label">HTE Supervisor</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
